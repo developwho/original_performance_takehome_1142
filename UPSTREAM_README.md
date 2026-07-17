@@ -1,4 +1,7 @@
-# Anthropic's Original Performance Take-Home
+# Upstream README: Anthropic's Original Performance Take-Home
+
+> Preserved from the upstream repository at base commit `5452f74`
+> See [`README.md`](README.md) for this portfolio implementation.
 
 This repo contains a version of Anthropic's original performance take-home, before Claude Opus 4.5 started doing better than humans given only 2 hours.
 

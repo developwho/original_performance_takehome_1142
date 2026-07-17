@@ -1,0 +1,24 @@
+name: Verify solution
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify upstream tests are unchanged
+        run: git diff --exit-code 5452f74 -- tests/
+      - name: Run official submission tests
+        run: python tests/submission_tests.py

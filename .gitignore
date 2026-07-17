@@ -2,3 +2,26 @@ trace.json
 **/*.pyc
 .hypothesis
 .DS_Store
+
+# Local Python artifacts
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Local optimization workspace (not part of the portfolio release)
+.claude/
+CLAUDE.md
+exports/
+tools/
+experiment_log.md
+plan.md
+*_session_*.txt
+*Session*.txt
+대화원본.txt
+analyze_ops.py
+search_params*.py
+perf_takehome_best_*.py
+perf_takehome_temp_*.py
+perf_takehome_opus.py
+perf_takehome_c6pushed.py
+perf_takehome_원본코드.py
