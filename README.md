@@ -67,6 +67,7 @@ git diff --exit-code 5452f74 -- tests/
 
 ## Attribution and usage
 
-This repository is a portfolio solution derived from Anthropic's [original challenge repository](https://github.com/anthropics/original_performance_takehome). The challenge, simulator, tests, and trace tooling originate from Anthropic; the optimized kernel and accompanying portfolio documentation are the solution work presented here.
+This repository is derived from Anthropic's [original challenge repository](https://github.com/anthropics/original_performance_takehome). 
+The challenge, simulator, tests, and trace tooling originate from Anthropic; the optimized kernel and accompanying project documentation are the solution work presented here.
 
 The upstream repository does not currently include an explicit open-source license. Accordingly, this repository does not add a license over upstream material. Review the upstream terms before redistributing or reusing the code beyond GitHub's repository viewing and forking functionality.
